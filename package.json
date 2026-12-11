@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "site": "npm start --prefix ../hub-de-leitura-integrado",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
