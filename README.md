@@ -1,3 +1,5 @@
+<a href="https://pepemacedo.github.io"><picture><source media="(max-width: 600px)" srcset="assets/capa-celular.webp"><img src="assets/capa.webp" width="100%" alt="Capa do projeto exercicio-pratico-cypress, com link para o meu portfólio"></picture></a>
+
 # Exercício prático: testes de UI com Cypress (Hub de Leitura)
 
 > Projeto de **estudo** do curso de Qualidade de Software da EBAC.
