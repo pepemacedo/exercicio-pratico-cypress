@@ -52,6 +52,7 @@ npm test        # modo headless
 | TC-003 | `produtos.cy.js` | Abrir os detalhes de um livro pelo catálogo e conferir o título | Positivo |
 | TC-004 | `produtos.cy.js` | Adicionar um livro à cesta e conferir o item na cesta | Positivo |
 | TC-005 | `produtos.cy.js` | Fluxo de reserva: login, cesta e confirmação | Positivo |
+| TC-015 | `bug-001.cy.js` | Reserva recusada pela API não deve ser confirmada na tela (falha por causa do BUG-001) | Negativo |
 
 ## Autor
 Pedro Macedo — [github.com/pepemacedo](https://github.com/pepemacedo)
@@ -67,6 +68,7 @@ Pedro Macedo — [github.com/pepemacedo](https://github.com/pepemacedo)
 - **Resultado esperado:** a tela deveria mostrar um erro, já que a reserva não foi feita.
 - **Impacto:** o usuário sai achando que reservou o livro, mas a reserva não existe. O problema não é o servidor aceitar duas vezes (ele recusa corretamente), e sim a interface confirmar algo que a API rejeitou.
 - O TC-005 confere a tela de confirmação, por isso ele passa mesmo quando a reserva é recusada.
+- O TC-015 (`bug-001.cy.js`) simula a recusa da API com `cy.intercept` e **falha enquanto o bug existir**.
 
 **BUG-002: mensagens de erro de senha e de termos não aparecem na tela**
 - No login (senha vazia) e no cadastro (senha curta ou termos não aceitos), o campo fica vermelho, mas o texto do erro ("Por favor, insira a senha.", "Por favor, crie uma senha com pelo menos 6 caracteres.", "Você deve aceitar os termos de uso.") continua escondido.
