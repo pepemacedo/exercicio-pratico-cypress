@@ -31,7 +31,8 @@ npm run site
 ```
 3. Em outro terminal, abra o Cypress:
 ```bash
-npx cypress open
+npm run abrir   # modo interativo
+npm test        # modo headless
 ```
 
 ## Cenários cobertos
